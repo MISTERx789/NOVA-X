@@ -1,2 +1,1 @@
-# NOVA-X
-Jamoamiz axil 😊
+
